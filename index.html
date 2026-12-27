@@ -177,10 +177,10 @@ body.open .hint{display:none}
 }
 @media (max-width:560px){
   :root{--w:34px}
-  .files.open{--w:24px}
-  .files.open .tab{padding:14px 4px}
-  .files.open .code,.files.open .cap{display:none}
-  .in{padding:16px 12px 60px 10px}
+  .files.open .file:not(.on){display:none}
+  .files.open .file.on .tab{display:none}
+  .files.open .file.on .body{flex:1;width:100%}
+  .in{padding:16px 16px 60px}
   .subs{gap:6px}
   .stab{padding:6px 10px;font-size:.78rem}
   .polaroid{grid-template-columns:84px 1fr;gap:12px}
